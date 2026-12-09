@@ -1,0 +1,388 @@
+
+/* =====================================
+   IDENTIDAD VISUAL DE MAYDENT
+   Morado + Turquesa + Azul + Blanco
+===================================== */
+
+/* VARIABLES DE COLOR */
+
+:root {
+    --morado: #6D4BC3;
+    --morado-oscuro: #50339A;
+    --lavanda: #EEE8FA;
+
+    --turquesa: #19A9B8;
+    --turquesa-oscuro: #087F8C;
+    --turquesa-claro: #E6F7F8;
+
+    --azul: #123B5A;
+    --azul-claro: #234F70;
+
+    --blanco: #FFFFFF;
+    --fondo: #F7F9FC;
+    --texto: #34495E;
+}
+
+
+/* CONFIGURACIÓN GENERAL */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--fondo);
+    color: var(--texto);
+    line-height: 1.7;
+}
+
+
+/* ENCABEZADO */
+
+.encabezado {
+    background: var(--blanco);
+    text-align: center;
+    padding: 22px 20px 18px;
+    border-bottom: 4px solid var(--turquesa);
+    box-shadow: 0 3px 12px rgba(18, 59, 90, 0.08);
+}
+
+.contenedor-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.titulo-accesible {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.logo {
+    display: block;
+    width: 270px;
+    max-width: 85%;
+    height: auto;
+    object-fit: contain;
+}
+
+.lema {
+      color: var(--morado);
+    font-size: 1.7rem;
+    font-weight: bold;
+    margin: 12px 0 22px;
+    letter-spacing: 0.5px;
+}
+
+
+/* MENÚ DE NAVEGACIÓN */
+
+.menu {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    list-style: none;
+}
+
+.menu a {
+    display: block;
+    color: var(--azul);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 9px 15px;
+    border-radius: 22px;
+    transition: all 0.3s ease;
+}
+
+.menu a:hover {
+    background-color: var(--lavanda);
+    color: var(--morado-oscuro);
+}
+
+
+/* CONTENIDO PRINCIPAL */
+
+main {
+    max-width: 1100px;
+    margin: 38px auto;
+    padding: 0 20px;
+}
+
+.seccion {
+    background-color: var(--blanco);
+    padding: 35px;
+    margin-bottom: 28px;
+    border-radius: 15px;
+    box-shadow: 0 4px 18px rgba(18, 59, 90, 0.07);
+    scroll-margin-top: 20px;
+}
+
+.seccion h2 {
+    color: var(--morado);
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid var(--turquesa-claro);
+}
+
+.seccion p {
+    margin-bottom: 15px;
+}
+
+
+/* IMAGEN PRINCIPAL */
+
+.imagen-principal {
+    display: block;
+    width: 100%;
+    max-height: 380px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin: 20px 0;
+}
+
+
+/* SERVICIOS */
+
+.contenedor-servicios {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.tarjeta-servicio {
+    background: linear-gradient(
+        135deg,
+        var(--turquesa-claro),
+        var(--lavanda)
+    );
+    border-left: 5px solid var(--turquesa);
+    padding: 22px;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.tarjeta-servicio:hover {
+    transform: translateY(-4px);
+}
+
+.tarjeta-servicio h3 {
+    color: var(--azul);
+    margin-bottom: 8px;
+}
+
+.tarjeta-servicio p {
+    margin-bottom: 0;
+}
+
+
+/* TABLA DE HORARIOS */
+
+.contenedor-tabla {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+caption {
+    color: var(--morado);
+    font-weight: bold;
+    padding: 12px;
+}
+
+th,
+td {
+    border: 1px solid #DCE5ED;
+    padding: 14px;
+    text-align: left;
+}
+
+th {
+    background-color: var(--azul);
+    color: var(--blanco);
+}
+
+tbody tr:nth-child(even) {
+    background-color: var(--turquesa-claro);
+}
+
+
+/* VIDEO RESPONSIVO */
+
+.video-container {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    margin-top: 20px;
+}
+
+.video-container iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    border-radius: 12px;
+}
+
+
+/* FORMULARIO DE CONTACTO */
+
+#formulario-contacto {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.campo-formulario label {
+    display: block;
+    font-weight: bold;
+    color: var(--azul);
+    margin-bottom: 7px;
+}
+
+.campo-formulario input,
+.campo-formulario textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #C9D8E3;
+    border-radius: 8px;
+    font: inherit;
+    background-color: var(--blanco);
+}
+
+.campo-formulario input:focus,
+.campo-formulario textarea:focus {
+    outline: 2px solid var(--turquesa);
+    border-color: var(--morado);
+}
+
+#formulario-contacto button {
+    background: linear-gradient(
+        135deg,
+        var(--morado),
+        var(--turquesa-oscuro)
+    );
+    color: var(--blanco);
+    border: none;
+    padding: 14px 24px;
+    border-radius: 25px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+#formulario-contacto button:hover {
+    transform: translateY(-2px);
+}
+
+#respuesta-formulario {
+    margin-top: 15px;
+    color: var(--turquesa-oscuro);
+    font-weight: bold;
+}
+
+
+/* PIE DE PÁGINA */
+
+.pie-pagina {
+    background-color: var(--azul);
+    color: var(--blanco);
+    text-align: center;
+    padding: 32px 20px;
+    border-top: 5px solid var(--morado);
+}
+
+.pie-pagina p {
+    margin-bottom: 10px;
+}
+
+.pie-pagina nav a {
+    color: #70DDE0;
+    text-decoration: none;
+    margin: 0 8px;
+}
+
+.pie-pagina nav a:hover {
+    color: var(--blanco);
+    text-decoration: underline;
+}
+
+
+/* ACCESIBILIDAD: NAVEGACIÓN CON TECLADO */
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--morado);
+    outline-offset: 4px;
+}
+
+
+/* DISEÑO RESPONSIVO PARA CELULARES */
+
+@media (max-width: 700px) {
+
+    .encabezado {
+        padding: 18px 12px;
+    }
+
+    .logo {
+        width: 220px;
+    }
+
+    .lema {
+        font-size: 1rem;
+    }
+
+    .menu {
+        gap: 5px;
+    }
+
+    .menu a {
+        padding: 8px 10px;
+        font-size: 0.88rem;
+    }
+
+    main {
+        margin: 22px auto;
+        padding: 0 12px;
+    }
+
+    .seccion {
+        padding: 23px 18px;
+    }
+
+    .seccion h2 {
+        font-size: 1.5rem;
+    }
+
+    .contenedor-servicios {
+        grid-template-columns: 1fr;
+    }
+
+    th,
+    td {
+        padding: 9px 7px;
+        font-size: 0.85rem;
+    }
+
+}
